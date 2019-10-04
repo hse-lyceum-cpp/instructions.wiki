@@ -1,1 +1,1 @@
-Welcome to the instructions wiki!
+Assignment с тестовой задачей: https://classroom.github.com/a/HSsnB9LO
